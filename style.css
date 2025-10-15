@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    gap: 50px;
+}
+
+.instruction-text {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.captcha-widget {
+    background-color: #f5f5f5;
+    border: 2px solid #d0d0d0;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.12);
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.captcha-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.captcha-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.captcha-checkbox {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #ccc;
+    border-radius: 3px;
+    background-color: white;
+    cursor: pointer;
+    appearance: none;
+    position: relative;
+}
+
+.captcha-checkbox:checked {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.captcha-checkbox:checked::after {
+    content: '✓';
+    position: absolute;
+    top: -3px;
+    left: 3px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.captcha-label {
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+}
+
+.captcha-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.hcaptcha-logo {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hcaptcha-svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.hcaptcha-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.privacy-terms {
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+}
+
+.privacy-terms:hover {
+    text-decoration: underline;
+}
+
+/* Animação suave para o checkbox */
+.captcha-checkbox {
+    transition: all 0.2s ease;
+}
+
+.captcha-checkbox:hover {
+    border-color: #007bff;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        gap: 35px;
+        padding: 25px;
+    }
+    
+    .instruction-text {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    
+    .captcha-widget {
+        transform: scale(1.05);
+        padding: 18px;
+        margin: 0;
+    }
+    
+    .captcha-content {
+        flex-direction: column;
+        gap: 18px;
+    }
+    
+    .captcha-checkbox {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .captcha-label {
+        font-size: 18px;
+    }
+    
+    .hcaptcha-text {
+        font-size: 20px;
+    }
+}
